@@ -65,7 +65,8 @@ export const Footer: React.FC = () => {
             </p>
             <div className="pt-2 text-xs text-slate-500 space-y-1">
               <p>상호명: {COMPANY_INFO.name} | 대표자: {COMPANY_INFO.ceo}</p>
-              <p>사업자 소재지: {COMPANY_INFO.address}</p>
+              <p>사업자등록번호: {COMPANY_INFO.bizRegNo} | 관광사업 등록번호: {COMPANY_INFO.tourismRegNo}</p>
+              <p>사업장 소재지: {COMPANY_INFO.address} | 전화: {COMPANY_INFO.tel}</p>
               <p>보증보험: {COMPANY_INFO.insurance}</p>
             </div>
           </div>

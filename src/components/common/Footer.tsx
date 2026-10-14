@@ -105,7 +105,9 @@ export const Footer: React.FC = () => {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} YAHO TRAVEL. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <span className="hover:text-slate-400 cursor-pointer">이용약관</span>
+            <a href="/terms.html" className="hover:text-slate-300 transition-colors">이용약관</a>
+            <span>•</span>
+            <a href="/refund.html" className="hover:text-slate-300 transition-colors">환불정책</a>
             <span>•</span>
             <span className="hover:text-slate-400 cursor-pointer font-bold text-slate-400">개인정보처리방침</span>
             <span>•</span>

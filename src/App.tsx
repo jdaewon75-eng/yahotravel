@@ -83,7 +83,7 @@ export const App: React.FC = () => {
             {/* 3. 주력 맞춤 서비스 카드 3종 (소규모 프라이빗 / 맞춤 단체 / 힐링 골프온천) */}
             <ServiceCards onOpenInquiry={handleOpenInquiry} />
 
-            {/* 4. 월별 추천 관광지 섹터 (10월, 11월, 12월, 1월, 2월 테마 코스) */}
+            {/* 4. 월별 추천 관광지 섹터 (10월, 11월, 12월, 1월, 2월, 3월 테마 코스) */}
             <MonthlyTours onInquiryWithTour={handleInquiryWithTour} />
 
             {/* 4-0. 골프 추천코스 (북큐슈 유쿠하시 3색 골프 · 요금/일정/골프장/호텔) */}

@@ -32,7 +32,7 @@ export const MonthlyTours: React.FC<MonthlyToursProps> = ({ onInquiryWithTour })
           </p>
         </div>
 
-        {/* 10월 ~ 2월 월별 탭 네비게이션 */}
+        {/* 10월 ~ 3월 월별 탭 네비게이션 */}
         <div className="flex items-center justify-start sm:justify-center gap-2.5 sm:gap-3 overflow-x-auto pb-4 mb-10 no-scrollbar">
           {MONTHLY_TOURS.map((tour) => {
             const isSelected = tour.id === selectedTourId;
@@ -263,7 +263,7 @@ export const MonthlyTours: React.FC<MonthlyToursProps> = ({ onInquiryWithTour })
 
         </div>
 
-        {/* 5개 월 한눈에 보기 카드 그리드 */}
+        {/* 6개 월 한눈에 보기 카드 그리드 */}
         <div className="mt-12">
           <div className="flex items-center justify-between mb-6">
             <h4 className="text-lg sm:text-xl font-black text-yaho-navy-950 flex items-center gap-2">
@@ -272,7 +272,7 @@ export const MonthlyTours: React.FC<MonthlyToursProps> = ({ onInquiryWithTour })
             <span className="text-xs text-slate-500">카드를 누르면 해당 월의 상세 일정이 열립니다</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
             {MONTHLY_TOURS.map((tour) => {
               const isSelected = tour.id === selectedTourId;
               return (

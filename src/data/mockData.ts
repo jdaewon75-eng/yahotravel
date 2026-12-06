@@ -686,6 +686,57 @@ export const MONTHLY_TOURS: MonthlyTourPackage[] = [
         stay: '귀국 (일정 종료)'
       }
     ]
+  },
+  {
+    id: 'mar-tokyo-fuji',
+    month: 3,
+    monthLabel: '3월',
+    icon: '🗻',
+    seasonTag: '도쿄·후지산 벚꽃 절정',
+    title: '도쿄·후지산 벚꽃 투어',
+    flight: '김해 ↔ 하네다',
+    duration: '3박 4일',
+    catchphrase: '후지산과 도쿄 벚꽃, 봄의 절정을 걷다',
+    note: '벚꽃 개화 절정기 (3월 하순)',
+    image: 'https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=1200&auto=format&fit=crop',
+    accentColor: {
+      badgeBg: 'bg-rose-500',
+      badgeText: 'text-rose-950',
+      activeTab: 'bg-gradient-to-r from-rose-500 to-pink-500 text-white shadow-rose-200',
+      border: 'border-rose-200',
+      glow: 'shadow-rose-500/10'
+    },
+    highlights: [
+      '후지산과 벚꽃 한 프레임, 주레이토 파고다 절경',
+      '도쿄 3대 벚꽃 명소 우에노공원·메구로강·지도리가후치',
+      '가와구치코 후지산 전망 온천 료칸 숙박 & 아사쿠사·긴자 산책'
+    ],
+    days: [
+      {
+        day: 1,
+        rawText: '하네다 도착 → 아사쿠사 센소지·나카미세 → 우에노 공원 벚꽃 → 도쿄 스카이트리 전망 (도쿄 숙박)',
+        spots: ['하네다 도착', '아사쿠사 센소지·나카미세', '우에노 공원 벚꽃', '도쿄 스카이트리 전망'],
+        stay: '도쿄 시내 호텔'
+      },
+      {
+        day: 2,
+        rawText: '메구로강 벚꽃길 → 지도리가후치 벚꽃 → 신주쿠 교엔 → 메이지 신궁 → 시부야 스크램블 (도쿄 숙박)',
+        spots: ['메구로강 벚꽃길', '지도리가후치 벚꽃', '신주쿠 교엔', '메이지 신궁', '시부야 스크램블'],
+        stay: '도쿄 시내 호텔'
+      },
+      {
+        day: 3,
+        rawText: '가와구치코 도착 → 주레이토 파고다 (후지산·벚꽃 절경) → 오시노 핫카이 → 가와구치코 호수 → 후지산 전망 온천 료칸',
+        spots: ['가와구치코 도착', '주레이토 파고다 (후지산·벚꽃 절경)', '오시노 핫카이', '가와구치코 호수', '후지산 전망 온천 료칸'],
+        stay: '가와구치코 온천 료칸'
+      },
+      {
+        day: 4,
+        rawText: '가와구치코 호수 아침 산책 → 도쿄 귀환 → 긴자·도쿄역 쇼핑 → 하네다 공항 → 김해 귀국',
+        spots: ['가와구치코 호수 아침 산책', '도쿄 귀환', '긴자·도쿄역 쇼핑', '하네다 공항', '김해 귀국'],
+        stay: '귀국 (일정 종료)'
+      }
+    ]
   }
 ];
 
